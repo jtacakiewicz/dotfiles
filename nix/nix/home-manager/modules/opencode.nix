@@ -21,8 +21,8 @@ in
                         baseURL = "http://localhost:1147/v1";
                     };
                     models = {
-                        qwen36 = {
-                            name = "Qwen3.6 (local)";
+                        "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS" = {
+                            name = "Qwen4 35B A3B (local)";
                         };
                     };
                 };
@@ -34,7 +34,7 @@ in
                 };
             };
         };
-        tui = {
+        cli = {
             keybinds = {
                 messages_page_up = "ctrl+u";
                 messages_page_down = "ctrl+d";
