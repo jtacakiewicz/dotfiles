@@ -92,11 +92,15 @@
       pulse.enable = true;
     };
     services.blueman.enable = true;
+    virtualisation.docker = {
+        enable = true;
+        rootless.enable = false;
+    };
 
     users.users.jamjan = {
         isNormalUser = true;
         description = "jamjan";
-        extraGroups = [ "networkmanager" "wheel" "seat" ];
+        extraGroups = [ "networkmanager" "wheel" "seat" "docker" ];
 	shell = pkgs.zsh;
     };
 
